@@ -1,0 +1,17 @@
+[project]
+name = "sys1-extraction-sob-utils"
+version = "0.1.0"
+description = "Deterministic JigsawStack/sob scorer, System-1 contract telemetry, and failure-mode diagnostics for the Interfaze System One Extraction Challenge (BLR 2026)."
+requires-python = ">=3.11"
+dependencies = [
+    "jsonschema>=4.20",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
